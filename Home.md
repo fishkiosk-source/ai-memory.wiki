@@ -2,10 +2,10 @@
 
 Local-first, brain-inspired memory for coding agents. One SQLite file, hybrid recall, MCP-pluggable. Built for the OpenCode harness.
 
-- **Version:** 0.8.2 — see [[Changelog]]
+- **Version:** 0.8.3 — see [[Changelog]]
 - **Start here:** [[Architecture]] for design, [[MCP-Tools]] for the API, [[OpenCode-Harness]] for the agent wiring, [[Operations]] for backup/cron, [[Roadmap]] for what's next.
 - **Repo:** https://github.com/fishkiosk-source/ai-memory
-- **Status:** in daily use. 26 tests pass. `recall@3 = 1.0` on the 8-case eval.
+- **Status:** in daily use. 29 tests pass. `recall@3 = 1.0` on the 8-case eval.
 
 ## What it is
 

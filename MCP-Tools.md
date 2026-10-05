@@ -4,13 +4,13 @@ MCP server `ai-memory` (stdio local, streamable HTTP for LAN). All tools mirror 
 
 | Tool | What |
 |---|---|
-| `memory_store(text, kind, entity, key, importance, namespace, session_id)` | Store episode/fact/procedure. Returns id. |
+| `memory_store(text, kind, entity, key, importance, namespace, session_id)` | Store episode/fact/procedure. Prefix text with `proc: trigger -> steps` to force procedure capture. Returns id. |
 | `memory_recall(query, k, namespace)` | Hybrid recall. Hits carry `score` + `_clock`. Reinforces + logs access. |
 | `memory_recent(limit, namespace)` | Last N `working` notes (session context). |
 | `memory_temporal(hours)` | `now` + `today` summary + sliding-window `activity`. |
 | `memory_forget(ref_id, query)` | Soft-delete into `trash`. Returns rows moved. |
 | `memory_restore(ref_id, query)` | Undo a forget within 30d. Re-embeds vectors. |
-| `memory_consolidate(limit, vacuum, llm)` | Distill unprocessed episodes. `llm=ollama|openai` opt-in. |
+| `memory_consolidate(limit, vacuum, llm, reprocess)` | Distill episodes into facts/procedures. `llm=ollama|openai` opt-in. `reprocess=true` backfills already-processed episodes after extractor changes. |
 | `memory_vacuum(older_than_days)` | Trivia + trash + working + access-log prune. |
 | `memory_export(path)` / `memory_import(path)` | JSONL dump/load, vectors recomputed. |
 | `memory_stats()` | Counts + embedder + vec coverage. |

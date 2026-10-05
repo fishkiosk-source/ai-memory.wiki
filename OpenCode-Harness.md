@@ -5,7 +5,7 @@ Global plugin `ai-memory` at `~/.config/opencode/plugins/ai-memory` (trace: `/tm
 - **First model call:** project-scoped briefing (profile + decisions + procedures for the namespace derived from cwd) + usage rules.
 - **Every prompt:** task-relevant recall prepended (`[Relevant memory ns=...]`).
 - **Idle/compact:** auto-store episode (90s debounce) + throttled consolidate (1× per 10min per namespace).
-- **Commands:** `/remember <text>`, `/recall <query>`, `/forget <text>`, `/stats`, `/consolidate`.
+- **Commands:** `/remember <text>` (`proc: trigger -> steps` saves a procedure), `/recall <query>`, `/forget <text>`, `/stats`, `/consolidate`.
 
 Gotchas learned the hard way:
 
